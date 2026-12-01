@@ -12,8 +12,8 @@
   display: block;
   color: #f2f2f2;
   text-align: center;
-  margin-left: 75px;
-  margin-right: 75px;
+  margin-left: 65px;
+  margin-right: 65px;
   padding: 14px 16px;  
   text-decoration: none;
   font-size: 25px;
@@ -24,6 +24,13 @@
 .active {
   background-color: #4CAF50;
   color: white;
+}
+
+.center {
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+  width: 50%;
 }
 
 /* Hide the link that should open and close the topnav on small screens */
